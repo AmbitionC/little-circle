@@ -1,8 +1,12 @@
 {
-  "_说明": "蘑菇森林 k 线本集画风，不改系列默认。样张挑定前 style_refs 留空；用户挑好 style_a/b/c 之一后，把那张拷成 style/pick.png 填进来。参考卡片只学画风，不当样张喂给 Codex。",
-  "name": "蘑菇森林·细线丝网印刷",
-  "style": "cozy hand-drawn storybook illustration, fine dark olive-brown ink linework, limited palette of olive green, moss green, mustard yellow and cream white with small accents of warm orange-red, flat color fills with a subtle screen-print grain, lush dense forest plants (big leaves, ferns, lotus pods, tiny flowers, moss), a clear pale open space around the main character so it reads at a glance, the main character is the brightest shape, one clear focus, warm late-afternoon light, cute rounded proportions and big round shiny eyes with white highlights (never narrow eyes), no text, no watermark",
-  "style_refs": [],
+  "_说明": "蘑菇森林 k 线画风＝用户自己出品的三张卡片（12-03 用户确认是自己的作品，可直接用原角色和原画风）。样张在 Mac 的 series/style/k01_refs/card1-3.png（已 gitignore，不进公开仓库）。",
+  "name": "蘑菇森林·用户原作卡片画风",
+  "style": "the exact art style of the reference cards: fine dark green-brown ink linework on every leaf and blade of grass, flat color fills with no gloss, no gradients and no glow, lush dense layered jungle-like forest filling the frame (big lotus leaves, tall grasses, ferns, lotus pods, small red-orange and pink flowers, moss), palette of deep teal green, olive, moss green, mustard yellow and cream with small red-orange accents, soft warm gentle light, calm and healing mood, no text, no watermark",
+  "style_refs": [
+    "../../series/style/k01_refs/card1.png",
+    "../../series/style/k01_refs/card2.png",
+    "../../series/style/k01_refs/card3.png"
+  ],
   "char_refs": true,
-  "video_style": "cozy hand-drawn storybook look, fine ink outlines, flat limited olive, moss, mustard and cream palette with warm orange accents, dense soft forest plants. Keep every character exactly as in the input image: same colors, hat, proportions and big round eyes, no morphing. One gentle continuous motion, slow calm camera, no fast cuts, no text, no subtitles. No kissing, no mouth-to-mouth contact, faces never touch at the mouth."
+  "video_style": "the exact look of the reference card: fine ink outlines, flat teal, olive, moss and mustard colors, dense forest plants, soft warm light, calm healing mood. Keep Momo exactly as in the input image: same leaf hat, round ochre body, cream belly, tiny round black dot eyes and :3 smile, no morphing. One slow gentle motion, slow calm camera, no fast cuts, no text, no subtitles. No kissing, no mouth-to-mouth contact, faces never touch at the mouth."
 }

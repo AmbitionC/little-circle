@@ -1,16 +1,16 @@
 {
-  "_说明": "蘑菇森林固定主角 Momo + 本集客人小刺猬。参考图 refs/<id>.png 等用户在 char_* 候选里挑好再拷过去，图片不进仓库。",
+  "_说明": "Momo 就是用户卡片里那只戴叶子帽的小动物（用户原作），refs/momo.png 从卡片裁出，不进仓库。小刺猬是本集客人，按同画风新设计。",
   "momo": {
-    "desc": "a tiny round field mouse with soft butter-cream fur, a white tummy, round ears with pink insides, big round shiny dark eyes with white highlights, a tiny pink nose and rosy cheeks, wearing a big red mushroom-cap hat with white spots whose brim is wider than her body, a little woven rattan backpack, holding a thin wooden walking stick with a small glowing paper lantern hanging from it",
-    "keep": "big red mushroom-cap hat with white spots, wider than her body; big ROUND shiny eyes; lantern stick",
+    "desc": "Momo, a chubby round little critter with short ochre-yellow fur, a big soft cream-white belly and cream muzzle, small round ears, tiny round black dot eyes, a small :3 cat-like smile with whiskers, a short tail, a small woven backpack, wearing a big floppy mossy-green lotus-leaf hat shaped like a mushroom cap with pale spots and visible leaf veins, much wider than her body, holding a tall thin bamboo stick topped with tiny glowing yellow seed lights",
+    "keep": "big floppy mossy-green lotus-leaf hat wider than her body; tiny round black dot eyes and :3 smile (NOT big anime eyes, no eye highlights); round ochre body with cream belly; tall thin bamboo stick",
     "size": 0.5,
-    "names": "\\bMomo\\b|\\bmouse\\b|小老鼠",
+    "names": "\\bMomo\\b|小老鼠",
     "pose": "standing",
     "ref": "refs/momo.png"
   },
   "hog": {
-    "desc": "a tiny round baby hedgehog even smaller than Momo, soft chestnut-brown spines, a round cream face, big round shiny black eyes with white highlights, a tiny black button nose and rosy cheeks",
-    "keep": "chestnut-brown soft spines, cream face, big ROUND shiny eyes, smaller than Momo",
+    "desc": "a tiny round baby hedgehog smaller than Momo, soft rounded chestnut-brown spines drawn with fine lines, a round cream face and cream belly, tiny round black dot eyes, a tiny black nose and a small calm smile",
+    "keep": "smaller than Momo; tiny round black dot eyes like Momo; chestnut spines, cream face",
     "size": 0.4,
     "names": "\\bhedgehog\\b|刺猬",
     "pose": "sitting",
