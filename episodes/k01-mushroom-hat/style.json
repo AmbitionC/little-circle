@@ -1,0 +1,8 @@
+{
+  "_说明": "蘑菇森林 k 线本集画风，不改系列默认。样张挑定前 style_refs 留空；用户挑好 style_a/b/c 之一后，把那张拷成 style/pick.png 填进来。参考卡片只学画风，不当样张喂给 Codex。",
+  "name": "蘑菇森林·细线丝网印刷",
+  "style": "cozy hand-drawn storybook illustration, fine dark olive-brown ink linework, limited palette of olive green, moss green, mustard yellow and cream white with small accents of warm orange-red, flat color fills with a subtle screen-print grain, lush dense forest plants (big leaves, ferns, lotus pods, tiny flowers, moss), a clear pale open space around the main character so it reads at a glance, the main character is the brightest shape, one clear focus, warm late-afternoon light, cute rounded proportions and big round shiny eyes with white highlights (never narrow eyes), no text, no watermark",
+  "style_refs": [],
+  "char_refs": true,
+  "video_style": "cozy hand-drawn storybook look, fine ink outlines, flat limited olive, moss, mustard and cream palette with warm orange accents, dense soft forest plants. Keep every character exactly as in the input image: same colors, hat, proportions and big round eyes, no morphing. One gentle continuous motion, slow calm camera, no fast cuts, no text, no subtitles. No kissing, no mouth-to-mouth contact, faces never touch at the mouth."
+}

@@ -1,0 +1,19 @@
+{
+  "_说明": "蘑菇森林固定主角 Momo + 本集客人小刺猬。参考图 refs/<id>.png 等用户在 char_* 候选里挑好再拷过去，图片不进仓库。",
+  "momo": {
+    "desc": "a tiny round field mouse with soft butter-cream fur, a white tummy, round ears with pink insides, big round shiny dark eyes with white highlights, a tiny pink nose and rosy cheeks, wearing a big red mushroom-cap hat with white spots whose brim is wider than her body, a little woven rattan backpack, holding a thin wooden walking stick with a small glowing paper lantern hanging from it",
+    "keep": "big red mushroom-cap hat with white spots, wider than her body; big ROUND shiny eyes; lantern stick",
+    "size": 0.5,
+    "names": "\\bMomo\\b|\\bmouse\\b|小老鼠",
+    "pose": "standing",
+    "ref": "refs/momo.png"
+  },
+  "hog": {
+    "desc": "a tiny round baby hedgehog even smaller than Momo, soft chestnut-brown spines, a round cream face, big round shiny black eyes with white highlights, a tiny black button nose and rosy cheeks",
+    "keep": "chestnut-brown soft spines, cream face, big ROUND shiny eyes, smaller than Momo",
+    "size": 0.4,
+    "names": "\\bhedgehog\\b|刺猬",
+    "pose": "sitting",
+    "ref": "refs/hog.png"
+  }
+}
