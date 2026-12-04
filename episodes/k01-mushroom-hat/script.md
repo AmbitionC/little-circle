@@ -75,6 +75,7 @@ shot 5, a tender warm moment: soft gentle rain in the lush forest; under a big l
 
 ## 7. 9 镜分镜主图（12-04 用户定刺猬 1 号，「可以，继续」）
 
+> 12-04 出完自查：f1、f9 第一次串进了原卡 2 的白狗柴犬，改用 f1b（去掉动物）做第 1 镜、f9 改以 f1b 为底图；f6 第一次刺猬在帽子外，已重出。分镜页同一链接 https://claude.ai/artifact/JTqxokzQmMvVmKfomTy1rd 。
 > 每张都带三张原卡做画风参考、Momo 和刺猬参考图。Momo 竹竿顶上必须有那串发光种子灯。f9 用 f1 做底图，只改光线（同机位，方便循环）。不跑 H3。
 
 <!-- 1 村子远景，窗灯亮起（无角色） -->
@@ -110,7 +111,7 @@ shot 5, a tender warm moment: soft gentle rain in the lush forest; under a big l
 <!-- 6 一顶帽子下，两个一起回家 -->
 **f6.png**
 ```
-shot 6: soft rain at dusk; seen from a little behind and to the side, [[momo]] and [[hog]] walk slowly side by side along a narrow mossy path, both sheltered under Momo's one big leaf hat, Momo's stick with the glowing seed lanterns lighting the path ahead, a few fireflies glowing softly among the ferns, the path leads toward the warm lights of the treehouse village far ahead; both small, about one quarter of the image height; the exact art style of the reference cards: fine dark green-brown ink linework on every leaf and blade of grass, flat color fills with no gloss and no gradients, lush dense layered forest (big lotus leaves, tall grasses, ferns, lotus pods, small red-orange and pink flowers, moss), muted warm palette of deep teal green, olive, moss green, mustard yellow and cream with small red-orange accents, soft gentle warm light, a calm healing cozy quiet mood that makes you want to take a deep breath, relaxed composition, characters keep exactly the reference faces: tiny round black dot eyes and :3 smiles, no big anime eyes, no squinting, no eye highlights, only the characters named in the prompt and no other animals or people, no text, no watermark, vertical 9:16, the scene drawn all the way to every edge, keep faces in the upper 60% of the image
+shot 6: soft rain at dusk; seen from a little behind and to the side, [[momo]] and [[hog]] walk slowly along a narrow mossy path huddled close together, the little hedgehog tucked right against Momo's side, Momo holding her big leaf hat tilted over both of them so the hedgehog is fully under the hat and dry, raindrops falling only on the hat, Momo's stick with the glowing seed lanterns lighting the path ahead, a few fireflies glowing softly among the ferns, the path leads toward the warm lights of the treehouse village far ahead; both small, about one quarter of the image height; the exact art style of the reference cards: fine dark green-brown ink linework on every leaf and blade of grass, flat color fills with no gloss and no gradients, lush dense layered forest (big lotus leaves, tall grasses, ferns, lotus pods, small red-orange and pink flowers, moss), muted warm palette of deep teal green, olive, moss green, mustard yellow and cream with small red-orange accents, soft gentle warm light, a calm healing cozy quiet mood that makes you want to take a deep breath, relaxed composition, characters keep exactly the reference faces: tiny round black dot eyes and :3 smiles, no big anime eyes, no squinting, no eye highlights, only the characters named in the prompt and no other animals or people, no text, no watermark, vertical 9:16, the scene drawn all the way to every edge, keep faces in the upper 60% of the image
 ```
 
 <!-- 7 屋里炉火和热可可 -->
@@ -125,8 +126,14 @@ shot 7: inside a cozy round wooden mushroom house, a tiny stone stove with a sof
 shot 8: inside the cozy mushroom house by the soft glow of the stove, [[momo]] and [[hog]] are wrapped together in one knitted blanket, leaning against each other, both peacefully asleep with gently closed eyes drawn as small calm curves (asleep, peaceful), the hedgehog resting against Momo's side, cheeks not touching at the mouth, the empty mugs on the table, rain gently on the window; very calm, soft warm light; the exact art style of the reference cards: fine dark green-brown ink linework on every leaf and blade of grass, flat color fills with no gloss and no gradients, lush dense layered forest (big lotus leaves, tall grasses, ferns, lotus pods, small red-orange and pink flowers, moss), muted warm palette of deep teal green, olive, moss green, mustard yellow and cream with small red-orange accents, soft gentle warm light, a calm healing cozy quiet mood that makes you want to take a deep breath, relaxed composition, characters keep exactly the reference faces: tiny round black dot eyes and :3 smiles, no big anime eyes, no squinting, no eye highlights, only the characters named in the prompt and no other animals or people, no text, no watermark, vertical 9:16, the scene drawn all the way to every edge, keep faces in the upper 60% of the image
 ```
 
+<!-- 1b 去掉 f1 里串进来的白狗、柴犬和小动物（正片用 f1b） -->
+**f1b.png** ← f1.png
+```
+keep exactly the same view, framing, houses, colors and light; only remove every animal and character: the white fluffy dog, the orange dog and the small creature with the leaf hat on the balcony are gone, leaving an empty wooden balcony with a few potted plants; no animals, no characters anywhere
+```
+
 <!-- 9 回到村子远景：雨停、月亮、那扇窗灯灭 -->
-**f9.png** ← f1.png
+**f9.png** ← f1b.png
 ```
 keep exactly the same view, framing and every house; change only the time: later at night after the rain, the sky clear with a soft round moon, wet leaves glinting gently, most windows still glowing warmly but one round window of a yellow mushroom-cap house in the middle has just gone dark (they are asleep); calm, peaceful, healing; no characters
 ```
