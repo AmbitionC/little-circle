@@ -1,8 +1,8 @@
 {
-  "_说明": "Momo 就是用户卡片里那只戴叶子帽的小动物（用户原作），refs/momo.png 从卡片裁出，不进仓库。小刺猬是本集客人，按同画风新设计。",
+  "_说明": "Momo 就是用户卡片里那只戴叶子帽的小动物（用户原作），refs/momo.png 从卡片裁出；小刺猬 12-04 用户定 1 号（hog_a，栗棕软刺），refs/hog.png 即 hog_a，备份在 series/style/k01_refs/hog.png。图片都不进仓库。",
   "momo": {
-    "desc": "Momo, a chubby round little critter with short ochre-yellow fur, a big soft cream-white belly and cream muzzle, small round ears, tiny round black dot eyes, a small :3 cat-like smile with whiskers, a short tail, a small woven backpack, wearing a big floppy mossy-green lotus-leaf hat shaped like a mushroom cap with pale spots and visible leaf veins, much wider than her body, holding a tall thin bamboo stick topped with tiny glowing yellow seed lights",
-    "keep": "big floppy mossy-green lotus-leaf hat wider than her body; tiny round black dot eyes and :3 smile (NOT big anime eyes, no eye highlights); round ochre body with cream belly; tall thin bamboo stick",
+    "desc": "Momo, a chubby round little critter with short ochre-yellow fur, a big soft cream-white belly and cream muzzle, small round ears, tiny round black dot eyes, a small :3 cat-like smile with whiskers, a short tail, a small woven backpack, wearing a big floppy mossy-green lotus-leaf hat shaped like a mushroom cap with pale spots and visible leaf veins, much wider than her body, holding a tall thin bamboo stick with a small dangling string of glowing warm-yellow seed-pod lanterns hanging from its top",
+    "keep": "big floppy mossy-green lotus-leaf hat wider than her body; tiny round black dot eyes and :3 smile (NOT big anime eyes, no eye highlights); round ochre body with cream belly; tall thin bamboo stick with a small string of glowing seed-pod lanterns at the top",
     "size": 0.5,
     "names": "\\bMomo\\b|小老鼠",
     "pose": "standing",
