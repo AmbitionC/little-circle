@@ -137,3 +137,14 @@ keep exactly the same view, framing, houses, colors and light; only remove every
 ```
 keep exactly the same view, framing and every house; change only the time: later at night after the rain, the sky clear with a soft round moon, wet leaves glinting gently, most windows still glowing warmly but one round window of a yellow mushroom-cap house in the middle has just gone dark (they are asleep); calm, peaceful, healing; no characters
 ```
+
+<!-- 12-05 用户确认分镜「可以」：第 7、8 镜帽子挂墙上，其余不变（在原图上改，正片用 f7b、f8b） -->
+**f7b.png** ← f7.png
+```
+keep exactly the same room, framing, characters, poses, mugs, colors and light; change only one thing: Momo is no longer wearing her big leaf hat, her head is bare showing her small round ochre ears, and the big floppy mossy-green leaf hat now hangs on a wooden peg on the wall beside the round window; Momo's face stays exactly the same with tiny round black dot eyes and :3 smile
+```
+
+**f8b.png** ← f8.png
+```
+keep exactly the same room, framing, characters, blanket, poses, sleeping faces, colors and light; change only one thing: Momo is no longer wearing her big leaf hat, her head is bare showing her small round ochre ears, and the big floppy mossy-green leaf hat now hangs on a wooden peg on the wall beside the round window; both still peacefully asleep
+```
