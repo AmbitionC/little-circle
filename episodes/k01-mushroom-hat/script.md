@@ -148,3 +148,32 @@ keep exactly the same room, framing, characters, poses, mugs, colors and light; 
 ```
 keep exactly the same room, framing, characters, blanket, poses, sleeping faces, colors and light; change only one thing: Momo is no longer wearing her big leaf hat, her head is bare showing her small round ochre ears, and the big floppy mossy-green leaf hat now hangs on a wooden peg on the wall beside the round window; both still peacefully asleep
 ```
+
+## 8. 成片关键帧和张嘴帧（12-07 用户「H 三生成一版」）
+
+> H3 做 1、3、6、7 四段氛围镜头（h3/ 里的提示词）；说话那几秒用关键帧 + 张嘴帧。其余镜头关键帧。
+
+**f2a.png** ← f2.png
+```
+keep exactly the same scene, house, door, light and framing; change only: the round wooden door is open just a little, and Momo is only peeking out from behind the door edge, half of her body and her big leaf hat visible, looking out curiously with the same tiny round black dot eyes and :3 smile, her stick with the glowing seed lanterns still inside; nothing else changes
+```
+
+**f3_momo.png** ← f3.png
+```
+keep everything exactly the same; only Momo opens her small mouth in a soft happy little "o" as if saying hello to the rain, eyes stay tiny round black dots exactly as before, nothing else changes
+```
+
+**f4b.png** ← f4.png
+```
+keep exactly the same scene, rain, light and framing; change only: Momo leans down a little toward the hedgehog with a kind gentle smile, the hedgehog looks up at her calmly; nothing else changes, both keep tiny round black dot eyes
+```
+
+**f5a.png** ← f5.png
+```
+keep exactly the same scene, rain, light and framing; change only: Momo is crouched down beside the hedgehog with her big leaf hat still on her own head, her paws lifting the hat brim as she begins to take it off, looking at the hedgehog kindly; the hedgehog sits a little damp and curled; their faces keep a clear gap; nothing else changes
+```
+
+**f5_momo.png** ← f5.png
+```
+keep everything exactly the same; only Momo opens her small mouth in a happy little open smile as if saying "share my hat", eyes stay tiny round black dots exactly as before, the hedgehog keeps its mouth closed, nothing else changes
+```

@@ -1,0 +1,7 @@
+{
+  "_说明": "K01 蘑菇森林本集配音（12-05 试音推荐，12-07 用户说先按推荐做）：旁白 1 号 Faith（multilingual_v2 0.85 倍速，轻声），Momo 1 号 Lily（v3）。见 tools/storybook-video/k01_voices.py。",
+  "narrator": {"provider": "elevenlabs", "voice": "bIQlQ61Q7WgbyZAL7IWj", "model": "eleven_multilingual_v2",
+               "settings": {"stability": 0.6, "similarity_boost": 0.75, "style": 0.15, "speed": 0.85}},
+  "momo": {"provider": "elevenlabs", "voice": "Pt5YrLNyu6d2s3s4CVMg", "model": "eleven_v3",
+           "settings": {"stability": 0.5, "similarity_boost": 0.75}}
+}
