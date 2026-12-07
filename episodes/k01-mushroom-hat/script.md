@@ -144,9 +144,19 @@ keep exactly the same view, framing and every house; change only the time: later
 keep exactly the same room, framing, characters, poses, mugs, colors and light; change only one thing: Momo is no longer wearing her big leaf hat, her head is bare showing her small round ochre ears, and the big floppy mossy-green leaf hat now hangs on a wooden peg on the wall beside the round window; Momo's face stays exactly the same with tiny round black dot eyes and :3 smile
 ```
 
+**f7c.png** ← f7b.png
+```
+keep exactly the same room, framing, style, colors, light, mugs, hat on the wall peg and both characters' look; change only the seating: Momo sits on the left end of the bench and the little hedgehog sits on a small separate wooden stool on the right side of the little round table, so there is a clear wide gap of about one body width between them with the table between, both sit upright facing the viewer holding their own mug in both paws, faces far apart; both keep tiny round black dot eyes and soft smiles
+```
+
 **f8b.png** ← f8.png
 ```
 keep exactly the same room, framing, characters, blanket, poses, sleeping faces, colors and light; change only one thing: Momo is no longer wearing her big leaf hat, her head is bare showing her small round ochre ears, and the big floppy mossy-green leaf hat now hangs on a wooden peg on the wall beside the round window; both still peacefully asleep
+```
+
+**f8c.png** ← f8b.png
+```
+keep exactly the same cozy room, framing, style, colors, warm lantern light, mushroom canopy, window and the two mugs on the little table; change only the sleeping arrangement: Momo sleeps on her own on the left side under the knitted blanket, and the little hedgehog sleeps curled up in its own small round woven basket bed with a tiny blanket on the right side, with a clear wide gap of about one body width between them, both on their backs facing up with peaceful closed eyes and soft smiles, faces far apart and not touching
 ```
 
 ## 8. 成片关键帧和张嘴帧（12-07 用户「H 三生成一版」）
