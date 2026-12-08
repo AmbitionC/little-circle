@@ -187,3 +187,52 @@ keep exactly the same scene, rain, light and framing; change only: Momo is crouc
 ```
 keep everything exactly the same; only Momo opens her small mouth in a happy little open smile as if saying "share my hat", eyes stay tiny round black dots exactly as before, the hedgehog keeps its mouth closed, nothing else changes
 ```
+
+## 9. 12-08 修正版分镜（色板拉回原卡、Momo 去猫样）
+
+> 用户说 v2「质量太差」。自查发现关键帧越往后越暖黄、Momo 在 6/7/8 镜被画成了橙色尖耳猫。这一组在原关键帧上改色、改 Momo，构图不动；出图加 `--key-style`，每张都附原卡 1、2 当参考。第 7 镜隔桌坐、第 8 镜各睡各床保持不变。
+
+**f1g.png** ← f1b.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow, no warm golden or orange cast over the scene, mustard and cream only as small accents, small red-orange flowers and the warm window glows as tiny accents; keep the fine dark ink linework and flat fills; keep exactly the same view, framing, houses, stream and plants; no characters
+```
+
+**f2g.png** ← f2a.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow, no warm golden cast over the scene, the mushroom-house cap a muted mustard, the warm doorway light kept small; keep the fine dark ink linework and flat fills; keep exactly the same framing, house, door and pose; Momo peeking from the door must look exactly like the reference card: muted olive-khaki fur (not orange), cream muzzle, round otter-like face with tiny round black dot eyes and a :3 smile, no pointed ears
+```
+
+**f3g.png** ← f3.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow, no warm golden cast over the scene, mustard and cream only as small accents; keep the fine dark ink linework, flat fills and the gentle rain; keep exactly the same framing and pose; Momo must look exactly like the reference card: muted olive-khaki ochre fur (not orange, not bright yellow), cream muzzle and belly, round otter-like face with tiny round black dot eyes, tiny dark nose, :3 smile and thin whiskers, only two tiny half-round ears at the sides of the head, never pointed, not a cat face
+```
+
+**f4g.png** ← f4.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow, no warm golden cast over the scene, mustard and cream only as small accents; keep the fine dark ink linework, flat fills and the gentle rain; keep exactly the same framing and poses; Momo must look exactly like the reference card: muted olive-khaki ochre fur (not orange), cream muzzle and belly, round otter-like face with tiny round black dot eyes and a :3 smile, only tiny half-round ears, never pointed; the little hedgehog stays a cute round storybook hedgehog with a round cream face, tiny dot eyes, tiny nose and no long snout
+```
+
+**f5g.png** ← f5a.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow, no warm golden cast over the scene, mustard and cream only as small accents; keep the fine dark ink linework, flat fills and the gentle rain; keep exactly the same framing and poses, faces keep a clear gap; Momo must look exactly like the reference card: muted olive-khaki ochre fur (not orange), cream muzzle and belly, round otter-like face with tiny round black dot eyes and a :3 smile, only tiny half-round ears, never pointed, not a cat face; the little hedgehog keeps a round cream face, tiny dot eyes and no long snout
+```
+
+**f6g.png** ← f6.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow, no warm golden or orange cast over the scene, mustard and cream only as small accents, the distant warm windows kept small; keep the fine dark ink linework, flat fills and the gentle rain; keep exactly the same framing, path and poses with both walking side by side under the one leaf hat; Momo must look exactly like the reference card: muted olive-khaki ochre fur (not orange, not a cat), cream muzzle and belly, round otter-like face with tiny round black dot eyes and a :3 smile, only two tiny half-round ears, never pointed cat ears; the little hedgehog keeps a round cream face, tiny dot eyes and no long snout
+```
+
+**f7g.png** ← f7c.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow and less orange, the room wood a muted olive-brown, only the small stove fire and lanterns stay warm as small accents; keep the fine dark ink linework and flat fills; keep exactly the same room, framing and seating: Momo on the left end of the bench, the hedgehog on its own separate stool on the right, a clear wide gap with the table between them, faces far apart, each holding its own mug, the leaf hat on the wall peg; Momo with her hat off must look exactly like the reference card: muted olive-khaki ochre fur (not orange, not bright yellow), cream muzzle and belly, round otter-like face with tiny round black dot eyes and a :3 smile, only two tiny half-round ears low at the sides of her round head, never pointed, not cat ears, not a cat face
+```
+
+**f8g.png** ← f8c.png
+```
+recolor the whole picture to match the attached original reference cards exactly: cooler, muted, slightly greyish deep teal-green and olive-green palette with deep blue-green shadows, much less yellow and less orange, the knitted blanket a muted sage or soft cream instead of bright yellow, only the small lantern glow stays warm as a small accent; keep the fine dark ink linework and flat fills; keep exactly the same room, framing and sleeping arrangement: Momo asleep on her own on the left under her blanket, the hedgehog asleep in its own woven basket bed on the right, a clear wide gap between them, faces far apart and not touching; Momo with her hat off must look exactly like the reference card: muted olive-khaki ochre fur (not orange), cream muzzle, round otter-like face with peaceful closed eyes drawn as small calm curves and a soft :3 smile, only two tiny half-round ears low at the sides of her round head, never pointed, not cat ears, not a cat face
+```
+
+**f9g.png** ← f9.png
+```
+recolor the whole picture to match the attached original reference cards exactly: muted, slightly greyish deep teal-green and olive-green palette with deep blue-green night shadows, mustard and cream only as small accents, the warm window glows kept small; keep the fine dark ink linework and flat fills; keep exactly the same view, framing, houses, moon, stream and the one dark window; no characters
+```

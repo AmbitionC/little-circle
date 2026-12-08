@@ -330,6 +330,7 @@ KEY_ASK = ("Edit the FIRST attached image. It is one drawing of an animation seq
 
 
 # 单集换画风（国风特别版等）：集目录里放 style.json，见 load_episode_style()
+KEY_STYLE = False      # --key-style：改图（关键帧）也带画风样张，用来把色板拉回样张
 EP_STYLE_REFS = None   # 不为 None 时，用这几张代替 series/style 当画风样张
 EP_CHAR_REFS = True    # False 时不带角色参考图（参考图是日系手绘，可能把画风拉回去）
 
@@ -404,7 +405,7 @@ def codex_generate(prompt, refs, log, use_style=True, base=None, shape="vertical
     base：关键帧的底图，排第一张，只改提示词里说的动作（底图本身就带画风和角色，不再带样张）。"""
     ask = (f"Use your built-in image_gen tool exactly once to generate ONE {shape}. "
            "Use this prompt verbatim:\n\n" + prompt + "\n\n")
-    styles = style_refs() if use_style and not base else []
+    styles = style_refs() if use_style and (not base or KEY_STYLE) else []
     # Codex 一次最多收 5 张附图：样张最多 2 张；角色多时拼成一张从左到右的阵容图
     styles = styles[:2]
     room = MAX_IMAGES - len(styles) - (1 if base else 0)
@@ -414,7 +415,11 @@ def codex_generate(prompt, refs, log, use_style=True, base=None, shape="vertical
         refs = [lineup(refs)]
         lineup_note = ("They are combined into ONE lineup image; from left to right it shows: "
                        + "; ".join(CHARACTERS[n] for n in names) + ". ")
-    if styles:
+    if styles and base:
+        ask += (f"The first attached image is the picture to edit. The next {len(styles)} attached image(s) are the "
+                "original STYLE reference cards: match their color palette, saturation, line work and flat fills exactly "
+                "(recolor the edited picture toward them), but do not copy their composition or scene.\n\n")
+    elif styles:
         ask += (f"The first {len(styles)} attached image(s) are the STYLE reference for this series. Match their art "
                 "style closely: rendering, line work, cel shading, eye style, lighting, color palette and background painting. "
                 "Do not copy their characters, poses, composition or scene.\n\n")
@@ -627,6 +632,7 @@ def main():
     ap.add_argument("--only", type=lambda s: s.split(","), help="只出这几张，如 p02,kling_first")
     ap.add_argument("--force", action="store_true", help="已有的也重出")
     ap.add_argument("--check", action="store_true", help="只检查角色写法（[[id]]、整句描述、参考图齐不齐），不出图")
+    ap.add_argument("--key-style", action="store_true", help="关键帧改图也附上画风样张（拉回色板用）")
     ap.add_argument("--allow-mismatch", action="store_true", help="角色检查有问题也照样出图（不推荐）")
     ap.add_argument("--comic", action="store_true", help="只出漫画剧本（三联横版漫画），剧本确认前给用户看")
     ap.add_argument("--comic-all", action="store_true", help="漫画剧本画全部格子：钩子 + 每页主图 + 每个动作关键帧，一格一个画面")
@@ -634,6 +640,8 @@ def main():
     ap.add_argument("--avatars", action="store_true", help="给这一集自己的角色（characters.json）出字幕头像 → 集目录 refs/avatars/<id>.png")
     ap.add_argument("--variant", help="换一种画法出对比图（series/style_variants.json），出到 out/<集>/variant_<名字>/，不动集目录")
     args = ap.parse_args()
+    global KEY_STYLE
+    KEY_STYLE = args.key_style
 
     failed = 0
     for t in args.targets:
